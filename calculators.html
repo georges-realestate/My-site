@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office calculators</title>
+<meta name="claude:search" content="Seven calculators for Dubai office property: rental yield and ROI, total cost of purchase, office value estimator, sale-and-leaseback, vacancy cost, space planner and total occupancy cost. Enter figures and see yields, fees, values and costs update instantly, with a WhatsApp button to ask for advice. Clean aluminium-grey instrument style with orange readouts and tabs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#111,#ececec);--mute:light-dark(#5c6066,#9aa0a6);--line:light-dark(#d3d5d9,#2c2f33);--acc:#ff4f00;--band:light-dark(#111,#0b0c0d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#f2f2f2;padding:28px 0 0}
+header h1{font-weight:600;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em}
+header p{margin:0 0 22px;color:#b8bcc2;max-width:60ch}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:12px 16px;text-decoration:none;color:#b8bcc2;border-radius:8px 8px 0 0;font-weight:500;font-size:15px;min-height:44px}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+nav a:focus-visible{outline:2px solid var(--acc)}
+</style>
+<header><div class="w">
+<h1>Office calculators</h1>
+<p>Quick numbers for Dubai office owners, investors and tenants. Change any figure and the results update.</p>
+<nav id="tabs" aria-label="Calculators"></nav>
+</div></header>
+
+<style>
+main{padding:28px 0 40px}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.1;margin:0 0 6px;font-weight:600;letter-spacing:-.01em}
+.lede{color:var(--mute);margin:0 0 22px;max-width:70ch}
+.g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;align-items:start}
+@media(max-width:820px){.g{grid-template-columns:minmax(0,1fr)}}
+form,.out{background:var(--card);border-radius:14px;padding:20px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-size:14px;font-weight:500}
+label span{display:block;margin-bottom:5px;color:var(--mute)}
+input,select{width:100%;font:500 16px Geist,system-ui,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+label.full{grid-column:1/-1}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.big div b{display:block;font-size:clamp(28px,3.6vw,38px);line-height:1.05;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.big div:first-child b{color:var(--acc)}
+.big small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.big i{font-style:normal;font-size:14px;color:var(--mute)}
+.rows{margin:14px 0 0;padding:0;list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rows li:last-child{border:0}
+.rows li.t{font-weight:600}
+.rows em{font-style:normal;font-variant-numeric:tabular-nums}
+.bar{grid-column:1/-1;height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
+.bar s{display:block;height:100%;background:var(--ink);opacity:.75}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cta span{font-size:14px;color:var(--mute)}
+</style>
+<main><div class="w" id="panel"></div></main>
+
+<style>
+footer{background:var(--band);color:#b8bcc2;font-size:14px;padding:26px 0}
+footer b{color:#f2f2f2;font-weight:600}
+footer p{margin:4px 0}
+</style>
+<footer><div class="w">
+<p><b>Georges Akkaoui</b> · Commercial real estate, fäm Properties · RERA BRN 102975</p>
+<p>WhatsApp / call +971 50 425 2209 · <a href="https://georgesakkaoui.com/">georgesakkaoui.com</a></p>
+<p>Results are indicative estimates, not a formal valuation, financial or legal advice. Government fees as published in 2026; check before you transact.</p>
+</div></footer>
+
+<script>
+{
+const WA='971504252209';
+const r0=n=>Math.round(n).toLocaleString('en-US');
+const aed=n=>'AED '+r0(n);
+const pc=(n,d=2)=>(isFinite(n)?n.toFixed(d):'0')+'%';
+const yrs=n=>isFinite(n)&&n>0?n.toFixed(1)+' yrs':'n/a';
+const trustee=p=>p<500000?2100:4200;
+const buyFees=(p,ag=2)=>({dld:p*.04,trustee:trustee(p),title:580,agency:p*ag/100*1.05});
+const pmt=(L,rate,y)=>{const i=rate/1200,n=y*12;return L<=0?0:i?L*i/(1-(1+i)**-n):L/n};
+
+// [name, median AED/sq ft (DXBinteract, 2026 YTD ready commercial resale), office service charge AED/sq ft/yr before VAT (latest published)]
+const B=[
+['Fortune Executive Tower, JLT',1470,14.41],
+['Preatoni, JLT',1710,13.89],
+['Jumeirah Bay Tower X2, JLT',1610,24.34],
+['1 Lake Plaza, JLT',1300,14.57],
+['Tiffany Towers, JLT',1540,14.29],
+['HDS Business Centre, JLT',1520,10.39],
+['Jumeirah Business Centre 3, JLT',0,0],
+['Jumeirah Business Centre 4, JLT',3000,26.06],
+['JLT – other towers (area median)',1780,0],
+['Park Lane Tower, Business Bay',2030,20.51],
+['Churchill Tower, Business Bay',1850,12.92]
+];
+const BO=B.map((b,i)=>[b[0],i]);
+const VO=[['5% (vacant / non-registered buyer)','5'],['None (tenanted, VAT-registered buyer)','0']];
+
+const C=[
+{id:'roi',tab:'Rental yield',title:'Rental yield & ROI',
+lede:'What an office really earns once service charges, empty months and purchase fees are counted.',
+f:[['b','Building',0,BO],['price','Purchase price (AED)',1800000],['size','Size (sq ft)',1200],['rent','Annual rent, excl. VAT (AED)',140000],['sc','Service charge (AED / sq ft / yr, before VAT)',14.41],['vac','Empty months per year',1],['mgmt','Management fee (% of rent)',5],['maint','Maintenance (AED / yr)',3000],['vat','VAT on purchase price','5',VO],['fees','Include purchase costs?','yes',[['Yes','yes'],['No','no']]]],
+run(v){const eff=v.rent*(12-v.vac)/12,sc=v.sc*v.size*1.05,mg=eff*v.mgmt/100*1.05,mt=v.maint*1.05,net=eff-sc-mg-mt;
+const fe=buyFees(v.price),vp=v.price*v.vat/100,fee=v.fees=='yes'?fe.dld+fe.trustee+fe.title+fe.agency+vp:0,inv=v.price+fee;
+return{big:[['Net yield',pc(net/inv*100),'on '+aed(inv)+' invested'],['Gross yield',pc(v.rent/v.price*100),'rent ÷ price'],['Payback',yrs(inv/net),aed(net/12)+' net a month']],
+rows:[['Rent received ('+(12-v.vac)+' months)',eff,1],['Service charge (+5% VAT)',-sc,1],['Management (+5% VAT)',-mg,1],['Maintenance (+5% VAT)',-mt,1],['Net annual income',net,0,1],['VAT on price ('+v.vat+'%)',v.fees=='yes'?vp:0],['DLD, trustee, title & agency (+VAT)',v.fees=='yes'?fee-vp:0],['Total invested',inv,0,1]],
+note:'Service charges for the listed buildings fill in automatically (latest published office rates, before VAT). Rent excludes the 5% VAT you add to the tenant\'s invoice and pass to the FTA. VAT you pay is recoverable if you are VAT-registered.',
+wa:`Hi Georges, I used your yield calculator: price ${aed(v.price)}, rent ${aed(v.rent)}. Can you find me offices with a better yield?`}}},
+
+{id:'purchase',tab:'Cost of purchase',title:'Total cost of purchase',
+lede:'Every fee on top of the price for a ready office in Dubai, with or without a mortgage.',
+f:[['price','Purchase price (AED)',1800000],['vat','VAT on price','5',VO],['ag','Agency fee (%)',2],['mort','Finance','no',[['Cash','no'],['Mortgage','yes']]],['ltv','Loan-to-value (%)',50],['rate','Interest rate (%)',5.5],['term','Loan term (years)',15],['arr','Bank arrangement fee (%)',1],['val','Bank valuation (AED)',3000]],
+run(v){const fe=buyFees(v.price,v.ag),m=v.mort=='yes',L=m?v.price*v.ltv/100:0;
+const reg=m?L*.0025+290:0,arr=m?L*v.arr/100*1.05:0,val=m?v.val*1.05:0,vp=v.price*v.vat/100;
+const fees=vp+fe.dld+fe.trustee+fe.title+fe.agency+reg+arr+val,cash=v.price-L+fees,mo=m?pmt(L,v.rate,v.term):0;
+return{big:[['Cash needed',aed(cash),m?'deposit plus all fees':'price plus all fees'],['Fees & VAT on top',aed(fees),pc(fees/v.price*100,1)+' of the price'],['Monthly payment',m?aed(mo):'–',m?'on a '+aed(L)+' loan':'cash purchase']],
+rows:[['VAT on price ('+v.vat+'%)',vp,1],['DLD transfer fee (4%, no VAT)',fe.dld,1],['Trustee office fee (incl. VAT)',fe.trustee,1],['Title deed & admin',fe.title,1],['Agency fee (+5% VAT)',fe.agency,1],['Mortgage registration (0.25% + AED 290)',reg,1],['Bank arrangement fee (+VAT)',arr,1],['Bank valuation (+VAT)',val,1],['Total fees & VAT',fees,0,1]],
+note:'Buying a commercial unit attracts 5% VAT on the price, paid before transfer. A tenanted unit sold to a VAT-registered buyer is usually a going concern with no VAT; take tax advice. Commercial loans usually come at a lower loan-to-value than homes.',
+wa:`Hi Georges, I'm looking at buying an office around ${aed(v.price)}. Can you walk me through the costs and options?`}}},
+
+{id:'value',tab:'Office value',title:'What is my office worth?',
+lede:'A quick estimate from recent sales in your building. For an exact figure, ask for a free valuation.',
+f:[['b','Building',0,BO],['size','Size (sq ft)',1200],['fit','Condition','0',[['Shell & core','-8'],['Fitted','0'],['Fitted & furnished','5']]],['flr','Floor','0',[['Low','-4'],['Mid','0'],['High','5']]],['view','View','0',[['Standard','0'],['Lake / Burj / sea view','5']]]],
+run(v){const b=B[v.b]||B[0];
+if(!b[1])return{big:[['Estimated value','On request','Not enough recent sales to publish a figure']],rows:[],note:'Ask for a free valuation based on the latest deals and listings in '+b[0]+'.',wa:`Hi Georges, I'd like a free valuation of my ${r0(v.size)} sq ft office in ${b[0]}.`};
+const adj=1+(+v.fit+ +v.flr+ +v.view)/100,psf=b[1]*adj,val=psf*v.size;
+return{big:[['Estimated value',aed(val),'about AED '+r0(psf)+' / sq ft'],['Likely range','AED '+r0(val*.9/1000)+'k–'+r0(val*1.1/1000)+'k','±10% around the estimate']],
+rows:[['Building median (2026 sales)',b[1]+' /sq ft'],['Adjustment for condition, floor & view',pc((adj-1)*100,0)],['Buyer adds 5% VAT if sold vacant',val*.05],['Service charge'+(b[2]?' ('+b[2]+' /sq ft + 5% VAT)':''),b[2]?b[2]*v.size*1.05:'Ask us']],
+note:'Estimate excludes VAT. Prices: DXBinteract median resale price per sq ft, ready commercial units, 2026 to date (Dec 2026). Service charges: latest published office rates. Adjustments are rules of thumb. DIFC or another building? Ask for a free valuation.',
+wa:`Hi Georges, I'd like a free valuation of my ${r0(v.size)} sq ft office in ${b[0]}.`}}},
+
+{id:'leaseback',tab:'Sale-and-leaseback',title:'Sale-and-leaseback',
+lede:'Sell the office you use, stay in it as a tenant, and free up cash for the business.',
+f:[['val','Sale price (AED)',2000000],['mtg','Mortgage outstanding (AED)',400000],['fee','Agency fee on sale (%)',2],['rent','Rent you pay back (AED / yr)',130000],['term','Lease term (years)',5],['esc','Rent increase per year (%)',0]],
+run(v){const cash=v.val-v.mtg-v.val*v.fee/100*1.05;let tot=0;for(let i=0;i<v.term;i++)tot+=v.rent*(1+v.esc/100)**i;
+return{big:[['Cash released',aed(cash),'after mortgage and fees'],['Rent over the lease',aed(tot),v.term+' years'],['Cash left after lease',aed(cash-tot),'still in your hands']],
+rows:[['Sale price (excl. VAT)',v.val],['Mortgage repaid',-v.mtg],['Agency fee (+5% VAT)',-v.val*v.fee/100*1.05],['Cash released',cash,0,1],['5% VAT on your rent over the lease',tot*.05],['Buyer\'s yield on this rent',pc(v.rent/v.val*100)],['Years of rent covered by the cash',yrs(cash/v.rent)]],
+note:'Rent excludes VAT; the 5% VAT on it is recoverable if your company is VAT-registered. Sold with you as tenant to a VAT-registered buyer, the sale is usually a going concern with no VAT on the price. A fair rent and a strong tenant (you) attract more investors.',
+wa:`Hi Georges, I'm interested in a sale-and-leaseback of my office (value around ${aed(v.val)}). Can we discuss?`}}},
+
+{id:'vacancy',tab:'Vacancy cost',title:'What an empty office costs you',
+lede:'Every empty month costs rent and service charges. Compare holding out with pricing to let.',
+f:[['b','Building',0,BO],['rent','Asking rent, excl. VAT (AED / yr)',150000],['size','Size (sq ft)',1200],['sc','Service charge (AED / sq ft / yr, before VAT)',14.41],['ut','Chiller & utilities when empty, incl. VAT (AED / month)',500],['m','Months empty at asking rent',4],['d','Rent discount to let fast (%)',5],['m2','Months empty at the lower rent',1]],
+run(v){const sc=v.sc*v.size*1.05,pm=v.rent/12+sc/12+v.ut;
+const A=v.rent*(12-v.m)/12-sc-v.ut*v.m,Bn=v.rent*(1-v.d/100)*(12-v.m2)/12-sc-v.ut*v.m2,diff=Bn-A;
+return{big:[['Cost per empty month',aed(pm),'lost rent + charges'],['Cost of '+v.m+' empty months',aed(pm*v.m),pc(pm*v.m/v.rent*100,0)+' of a year\'s rent'],[diff>=0?'Pricing right earns':'Holding out earns',aed(Math.abs(diff)),'more in the first year']],
+rows:[['Year 1 net, holding at asking rent',A,0,1],['Year 1 net, '+v.d+'% lower rent, let faster',Bn,0,1],['Lost rent per month',v.rent/12,1],['Service charge per month (+5% VAT)',sc/12,1],['Utilities per month',v.ut,1]],
+note:'Service charges for the listed buildings fill in automatically; the owner pays them, plus VAT, whether the office is let or empty.',
+wa:`Hi Georges, my office is vacant (asking ${aed(v.rent)} a year). Can you help me let it faster?`}}},
+
+{id:'space',tab:'Space planner',title:'How much office do I need?',
+lede:'Turn your team size into a target size and budget before you start viewing.',
+f:[['ppl','Team size (people)',15],['sty','Layout','100',[['Compact open plan','75'],['Standard','100'],['Private offices','140']]],['mr','Meeting rooms',1],['rec','Reception','yes',[['Yes','yes'],['No','no']]],['gr','Room to grow (%)',20],['psf','Target rent (AED / sq ft / yr)',100]],
+run(v){const base=v.ppl*(+v.sty)+v.mr*200+(v.rec=='yes'?150:0),need=Math.ceil(base*(1+v.gr/100)/50)*50,yr=need*v.psf;
+return{big:[['Target size',r0(need)+' sq ft','range '+r0(need*.9)+'–'+r0(need*1.1)],['Annual rent incl. VAT',aed(yr*1.05),aed(yr*1.05/12)+' a month'],['Per person',aed(yr*1.05/Math.max(v.ppl,1)),'a year, incl. VAT']],
+rows:[['Workspace ('+v.ppl+' × '+v.sty+' sq ft)',v.ppl*v.sty+' sq ft'],['Meeting rooms (200 sq ft each)',v.mr*200+' sq ft'],['Reception',(v.rec=='yes'?150:0)+' sq ft'],['Growth allowance',r0(need-base)+' sq ft'],['Rent excl. VAT',yr],['VAT on rent (5%)',yr*.05]],
+note:'Sample rent of AED 100 / sq ft excl. VAT; enter your own.',
+wa:`Hi Georges, I need about ${r0(need)} sq ft for a team of ${v.ppl}, budget around ${aed(yr)} a year. Can you send me options?`}}},
+
+{id:'occupancy',tab:'Occupancy cost',title:'Total cost of occupying an office',
+lede:'Rent is only part of it. See the real yearly cost and the cash you need on day one.',
+f:[['size','Size (sq ft)',1500],['psf','Rent, excl. VAT (AED / sq ft / yr)',100],['ch','Chiller / charges you pay, excl. VAT (AED / yr)',0],['fo','Fit-out, excl. VAT (AED / sq ft)',150],['term','Lease term (years)',3],['dewa','DEWA, incl. VAT (AED / month)',1200],['ej','Ejari & admin (AED, approx.)',250],['ag','Agency fee (% of rent)',5],['dep','Security deposit (% of rent)',10]],
+run(v){const rent=v.size*v.psf,vat=rent*.05,ch=v.ch*1.05,fo=v.size*v.fo*1.05,fy=fo/Math.max(v.term,1),ag=rent*v.ag/100*1.05,once=(ag+v.ej)/Math.max(v.term,1),dw=v.dewa*12;
+const tot=rent+vat+ch+fy+dw+once,dep=rent*v.dep/100;
+return{big:[['All-in per year',aed(tot),aed(tot/12)+' a month'],['Per sq ft',aed(tot/v.size),'vs '+v.psf+' headline rent'],['Cash on day one',aed(fo+ag+v.ej+dep),'fit-out, fees, deposit']],
+rows:[['Rent',rent,1],['VAT on rent (5%)',vat,1],['Chiller / charges (+5% VAT)',ch,1],['Fit-out (+5% VAT) spread over '+v.term+' yrs',fy,1],['DEWA (incl. VAT)',dw,1],['Agency (+5% VAT) + Ejari, spread over lease',once,1],['Total per year',tot,0,1],['Refundable deposit (not counted above)',dep]],
+note:'All figures include 5% VAT. If your company is VAT-registered, most of this VAT is recoverable.',
+wa:`Hi Georges, I'm planning a ${r0(v.size)} sq ft office, all-in about ${aed(tot)} a year. Can you help me find one?`}}}
+];
+
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+tabs.innerHTML=C.map(c=>`<a href="#${c.id}" id="t-${c.id}">${c.tab}</a>`).join('');
+let saved={};try{saved=JSON.parse(localStorage.getItem('gaCalc')||'{}')}catch(e){}
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+function field(c,[k,l,d,o]){const val=(saved[c.id]||{})[k]??d,id=c.id+'-'+k;
+if(o)return `<label class="${o.length>4?'full':''}" for="${id}"><span>${l}</span><select id="${id}" name="${k}">${o.map(([t,x])=>`<option value="${x}"${String(x)==String(val)?' selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+return `<label for="${id}"><span>${l}</span><input id="${id}" name="${k}" type="number" inputmode="decimal" step="any" value="${val}"></label>`}
+
+function show(){const id=location.hash.slice(1),c=C.find(x=>x.id==id)||C[0];
+for(const a of tabs.children)a.toggleAttribute('aria-current',a.id=='t-'+c.id);
+document.getElementById('t-'+c.id).scrollIntoView({block:'nearest',inline:'nearest'});
+panel.innerHTML=`<h2>${c.title}</h2><p class="lede">${c.lede}</p><div class="g"><form id="f">${c.f.map(x=>field(c,x)).join('')}</form><div class="out" id="out" aria-live="polite"></div></div>`;
+const f=document.getElementById('f');f.addEventListener('input',()=>upd(c,f));f.addEventListener('submit',e=>e.preventDefault());upd(c,f)}
+
+function upd(c,f){const v={};for(const [k,,d,o] of c.f){const el=f.elements[k];v[k]=o?el.value:(parseFloat(el.value)||0)}
+if('b' in v){v.b=+v.b;const s=(B[v.b]||[])[2];if(f.elements.sc&&f.dataset.b!==undefined&&+f.dataset.b!==v.b&&s){f.elements.sc.value=s;v.sc=s}f.dataset.b=v.b}
+saved[c.id]=v;try{localStorage.setItem('gaCalc',JSON.stringify(saved))}catch(e){}
+const r=c.run(v),nums=r.rows.filter(x=>x[2]).map(x=>Math.abs(x[1])),mx=Math.max(1,...nums);
+document.getElementById('out').innerHTML=
+`<div class="big">${r.big.map(([l,n,s])=>`<div><i>${l}</i><b>${n}</b><small>${s}</small></div>`).join('')}</div>
+<ul class="rows">${r.rows.map(([l,n,b,t])=>`<li class="${t?'t':''}"><span>${l}</span><em>${typeof n=='number'?(n<0?'– ':'')+aed(Math.abs(n)):n}</em>${b?`<div class="bar"><s style="width:${Math.abs(n)/mx*100}%"></s></div>`:''}</li>`).join('')}</ul>
+${r.note?`<p class="note">${r.note}</p>`:''}
+<div class="cta"><a class="btn" href="https://wa.me/${WA}?text=${encodeURIComponent(r.wa)}" target="_blank" rel="noopener">WhatsApp Georges</a><span>or call +971 50 425 2209</span></div>`}
+
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
