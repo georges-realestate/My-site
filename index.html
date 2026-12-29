@@ -501,6 +501,7 @@ nav .links{margin-left:auto}
              Leave it out and clicking shows the image full-screen.
    ===================================================================== */
 var PUBLICATIONS = [
+  {type:"Article", date:"29 Dec 2026", title:"Dubai Rent Can Now Be Paid Monthly: What It Means for Owners", summary:"Residential tenants can split the rent into 6 or 12 instalments while the landlord is still paid upfront. How it works, what it costs, and my read for owners.", image:"dubai-monthly-rent-payment-cover.jpg", file:"dubai-monthly-rent-payment.html"},
   {type:"Property profile", date:"Dec 2026", title:"Jumeirah Business Centre 1: what a shop sells for", summary:"Likely ground-floor shops sold at AED 3,900–4,500/sq ft, or AED 5.5–6.3M for 1,400 sq ft: 50–70% above the building median, based on DLD sales since Aug 2025.", image:"jbc1-shop-prices.jpg"},
   {type:"Article", date:"27 Dec 2026", title:"No Juniors Today, No Seniors Tomorrow", summary:"If AI replaces the juniors, who becomes the seniors? The savings show up now, the talent gap years later. How to redesign entry-level work so people still learn.", image:"no-juniors-today-no-seniors-tomorrow-cover.jpg", file:"no-juniors-today-no-seniors-tomorrow.pdf"},
   {type:"Client deliverable", date:"Dec 2026", title:"For landlords: why your office isn't letting, and what to change", summary:"The owner report I send when a listing stalls: what tenants see, what similar offices signed for, the price step I recommend and a four-week relaunch plan. Unit, tower and owner withheld.", image:"sample-owner-report-cover.jpg", file:"sample-owner-report.pdf"},
@@ -532,7 +533,7 @@ var PUBLICATIONS = [
       else{el.type='button';el.onclick=function(){lbImg.src=p.full||p.image;lbImg.alt=p.title;lb.classList.add('open');};}
       el.innerHTML='<div class="thumb"><img loading="lazy" src="'+esc(p.image)+'" alt="'+esc(p.title)+'"><span class="kind">'+esc(p.type)+'</span></div>'+
         '<div class="body"><div class="date">'+esc(p.date)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>'+
-        '<div class="go">'+(p.file?'Open PDF →':'View full size →')+'</div></div>';
+        '<div class="go">'+(p.file?(/\.html$/.test(p.file)?'Read article →':'Open PDF →'):'View full size →')+'</div></div>';
       grid.appendChild(el);
     });
   }
