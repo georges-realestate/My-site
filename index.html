@@ -501,6 +501,7 @@ nav .links{margin-left:auto}
              Leave it out and clicking shows the image full-screen.
    ===================================================================== */
 var PUBLICATIONS = [
+  {type:"Article", date:"2 Jan 2027", title:"Video: where Dubai's office districts sold and rented in 2026", summary:"Business Bay and JLT led both lists, while two neighbouring parts of Al Sufouh told opposite stories. 17 freehold districts ranked on DXBinteract commercial data (offices, shops and other business space).", image:"dubai-office-map-2026-cover.jpg", file:"dubai-office-map-2026.mp4"},
   {type:"Property profile", date:"31 Dec 2026", title:"For sale: a full floor in HDS Business Centre, JLT", summary:"10,368 sq ft with 8 parking spaces, asking AED 25M (AED 2,411/sq ft). Illustrative gross yields of 6.2% to 10.3%, based on rents registered in the tower in 2026.", image:"hds-full-floor-for-sale-cover.jpg", full:"hds-full-floor-for-sale.png"},
   {type:"Article", date:"29 Dec 2026", title:"Dubai Rent Can Now Be Paid Monthly: What It Means for Owners", summary:"Residential tenants can split the rent into 6 or 12 instalments while the landlord is still paid upfront. How it works, what it costs, and my read for owners.", image:"dubai-monthly-rent-payment-cover.jpg", file:"dubai-monthly-rent-payment.html"},
   {type:"Client deliverable", date:"28 Dec 2026", title:"For plot owners: what a Jebel Ali Hills plot is worth", summary:"A likely sale price of AED 3.25M–3.45M for a plot of about 10,500 sq ft, and the asking price I suggest, based on 11 similar plots sold from July to October 2026. Exact plot and owner withheld.", image:"sample-valuation-jebel-ali-hills-plot-cover.jpg", file:"sample-valuation-jebel-ali-hills-plot.pdf"},
@@ -535,7 +536,7 @@ var PUBLICATIONS = [
       else{el.type='button';el.onclick=function(){lbImg.src=p.full||p.image;lbImg.alt=p.title;lb.classList.add('open');};}
       el.innerHTML='<div class="thumb"><img loading="lazy" src="'+esc(p.image)+'" alt="'+esc(p.title)+'"><span class="kind">'+esc(p.type)+'</span></div>'+
         '<div class="body"><div class="date">'+esc(p.date)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>'+
-        '<div class="go">'+(p.file?(/\.html$/.test(p.file)?'Read article →':'Open PDF →'):'View full size →')+'</div></div>';
+        '<div class="go">'+(p.file?(/\.html$/.test(p.file)?'Read article →':/\.mp4$/.test(p.file)?'Watch the video →':'Open PDF →'):'View full size →')+'</div></div>';
       grid.appendChild(el);
     });
   }
